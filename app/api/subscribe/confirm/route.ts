@@ -121,6 +121,13 @@ export async function GET(req: Request) {
       elements: [
         {
           type: "button",
+          style: "primary",
+          text: { type: "plain_text", text: "OK", emoji: false },
+          action_id: "ack_subscriber",
+          value: JSON.stringify({ subscriberId: row.id }),
+        },
+        {
+          type: "button",
           style: "danger",
           text: { type: "plain_text", text: "BAN", emoji: false },
           action_id: "ban_subscriber",
